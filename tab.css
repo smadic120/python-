@@ -1,0 +1,35 @@
+/*タブの装飾*/
+.tab{
+    display: inline-block;                  /*インラインのブロック化*/
+    border-width: 1px 1px 0px 1px;          /*上側と左右に枠線を引く*/
+    border-style: solid;                    /*枠線の種類は実線*/
+    border-color: black;                  /*枠線の色は黒*/
+    border-radius: 0.75em 0.75em 0px 0px;   /*左右上の角だけ丸くする*/
+    padding: 0.75em lem;                    /*内側の余白量*/
+    font-weight: bold;                      /*タブの文字を太文字にする*/
+    color: block;                           /*タブの文字色を黒にする*/
+    background-color: #e0e0e0;            /*タブ非選択時に背景を灰色*/
+}
+
+/*タブにマウスポインタが乗った際の装飾*/
+.tab:hover{
+    color: green;                          /*タブの文字の色は緑色*/
+    background-color: #ccffcc;             /*タブの背景色は淡い青色*/
+    cursor: pointer;                         /*マウスポインタの形状を指にする*/
+}
+
+/*選択状態のタブ*/
+input:checked + .tab{
+    color: red;                            /*タブの文字の色を赤にする*/
+    background-color: #ffffcc              /*タブの背景色を淡い黄色に*/
+}
+
+/*ラジオボタンを非表示にする*/
+.tabbox input{
+    display:none;
+}
+
+/*タブの中身（共通装飾）*/
+.tabcontent{
+    display:none;                            /*標準*/
+}
